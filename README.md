@@ -1,34 +1,63 @@
-<h1 align="center">Andrew Lenz</h1>
-<p align="center"><strong>Software Engineer · Software Architecture · AI & Automation</strong></p>
-<p align="center">Milan, Italy 🇮🇹 · 5 years of professional experience</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/andrew-lenz-villanueva/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<h2 align="center">🚀 Bitnexus Lab</h2>
+<p align="center"><strong>Software engineering · Intelligent automation · Human-led AI</strong></p>
+<p align="center">Building software products and automation systems that connect business needs with technology.</p>
 
----
+<table>
+  <tr>
+    <td width="50%"><strong>🏗️ Enterprise engineering</strong><br>Architecture, functional analysis and client-focused software solutions.</td>
+    <td width="50%"><strong>🤖 AI & automation</strong><br>Specialized agents, business workflows and cloud-native systems.</td>
+  </tr>
+</table>
 
-### 👋 About me
+### ⚡ How we orchestrate AI agents
 
-Software engineer with five years of experience in enterprise software, particularly in the insurance sector. My career has evolved from application development to functional analysis and independent consulting, working with different clients and stakeholders to translate business needs into reliable software solutions.
+```mermaid
+flowchart TD
+    A["Client request / Human direction"] --> B["GPT orchestration → Main Assistant"]
+    B --> C["Atlas · Engineering"]
+    B --> D["Athena · Design"]
+    B --> E["Apollo · Marketing"]
+    B --> F["Themis · Operations"]
+    C --> G["Human review · Delivery"]
+    D --> G
+    E --> G
+    F --> G
+```
 
-My focus is on **software architecture, full-stack products, cloud infrastructure and intelligent automation**, connecting technical decisions with real business objectives.
+<p align="center"><em>Specialized departments collaborate through controlled tools, with human approval for critical decisions.</em></p>
 
-### 🤖 Bitnexus Lab
+### 🧩 Selected projects
 
-I'm building **Bitnexus Lab**, an independent initiative focused on software development and business process automation.
+<table>
+  <tr>
+    <td width="50%">
+      <strong>📄 Markdown PDF Preview</strong><br>
+      Page-accurate document editing and PDF previews.<br>
+      <a href="https://md-pdf-preview.andrew-lenz.com">Live app</a> · <a href="https://github.com/AndrewLenz21/md-pdf-preview">Source code</a>
+    </td>
+    <td width="50%">
+      <strong>🎙️ AI Recorder</strong><br>
+      Cross-platform audio capture and transcription.<br>
+      <a href="https://github.com/AndrewLenz21/ai-recorder/releases/latest">Downloads</a> · <a href="https://github.com/AndrewLenz21/ai-recorder">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🔒 Open Money Tracker</strong><br>
+      Privacy-first, local personal finance management.<br>
+      <a href="https://open-money-tracker.andrew-lenz.com">Live app</a> · <a href="https://github.com/AndrewLenz21/open-money-tracker">Source code</a>
+    </td>
+    <td width="50%">
+      <strong>🌐 SaaS Translator</strong><br>
+      Real-time multilingual chat and subscriptions.<br>
+      <a href="https://github.com/AndrewLenz21/saas-translation-app-public">Source code</a>
+    </td>
+  </tr>
+</table>
 
-Our approach combines human oversight with GPT-orchestrated AI agents across software engineering, design, marketing and operations. Specialized agents collaborate on development, testing and delivery through controlled tools and workflows, with human approval for critical decisions.
-
-### 🚀 Selected projects
-
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **Markdown PDF Preview** | Page-accurate document editing and PDF previews. | [Live app](https://md-pdf-preview.andrew-lenz.com) · [Code](https://github.com/AndrewLenz21/md-pdf-preview) |
-| **AI Recorder** | Cross-platform audio recording and transcription. | [Downloads](https://github.com/AndrewLenz21/ai-recorder/releases/latest) · [Code](https://github.com/AndrewLenz21/ai-recorder) |
-| **Open Money Tracker** | Local-first personal finance management. | [Live app](https://open-money-tracker.andrew-lenz.com) · [Code](https://github.com/AndrewLenz21/open-money-tracker) |
-| **SaaS Translator** | Real-time multilingual chat and subscriptions. | [Code](https://github.com/AndrewLenz21/saas-translation-app-public) |
-| **AI Generator SaaS** | Early exploration of multimodal AI and SaaS integrations. | [Code](https://github.com/AndrewLenz21/ai-generator-saas) |
+**Earlier explorations:** [AI Generator SaaS](https://github.com/AndrewLenz21/ai-generator-saas) · [More projects](https://github.com/AndrewLenz21?tab=repositories)
 
 ---
 
 <p align="center"><em>Building useful software. Connecting people, technology and intelligent systems.</em></p>
+<p align="center"><a href="https://www.linkedin.com/in/andrew-lenz-villanueva/">Connect on LinkedIn</a></p>
