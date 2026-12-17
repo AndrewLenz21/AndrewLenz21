@@ -1,6 +1,6 @@
-<h2 align="center">👋 Software Engineering & Intelligent Automation</h2>
+<h2 align="center">👋 Senior Software Engineer | Applied AI & Cloud Architecture</h2>
 <p align="center"><strong>5 years of experience · Enterprise software · AI-driven systems</strong></p>
-<p align="center">Connecting business requirements, software architecture and emerging technologies.</p>
+<p align="center">Building scalable software, multi-agent systems and intelligent automation for enterprise applications.</p>
 
 ### 📈 Professional journey
 
@@ -14,25 +14,29 @@
 
 <table>
   <tr>
-    <td width="50%"><strong>☁️ Software & cloud architecture</strong><br>Full-stack products, scalable services and reliable delivery.</td>
-    <td width="50%"><strong>🤖 AI & automation</strong><br>Multi-agent systems, intelligent workflows and human-led coordination.</td>
+    <td width="50%"><strong>☁️ Software & cloud architecture</strong><br>Full-stack applications, scalable cloud services, API integration and reliable delivery.</td>
+    <td width="50%"><strong>🤖 Applied AI & automation</strong><br>Multi-agent systems, model-independent orchestration, tool integration and intelligent workflows.</td>
   </tr>
 </table>
 
-### 🔗 Multi-agent orchestration
+### 🔗 AI systems & multi-agent orchestration
 
 ```mermaid
 flowchart TD
-    A["Human direction"] --> B["GPT · Orchestration"]
+    A["Human-led architecture"] --> B["Multi-agent orchestration"]
     B --> C["Engineering"]
-    B --> D["Design"]
+    B --> D["Design & UX"]
     B --> E["Operations"]
-    C --> F["Human review & delivery"]
+    B --> R["Research"]
+    C --> F["Automated testing & security checks"]
     D --> F
     E --> F
+    R --> F
+    F --> G["Human review & approval"]
+    G --> H["Production delivery"]
 ```
 
-<p align="center"><em>Specialized AI agents collaborate through controlled tools and workflows, with human oversight of critical decisions.</em></p>
+<p align="center"><em>Model-independent orchestration with specialized agents, automated quality controls and human oversight.</em></p>
 
 ---
 
