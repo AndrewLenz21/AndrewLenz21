@@ -1,5 +1,5 @@
 <h2 align="center">👋 Senior Software Engineer | Applied AI & Cloud Architecture</h2>
-<p align="center"><strong>5 years of experience · Enterprise software · AI-driven systems</strong></p>
+<p align="center"><strong>6 years of experience · Enterprise software · AI-driven systems</strong></p>
 <p align="center">Building scalable software, multi-agent systems and intelligent automation for enterprise applications.</p>
 
 ### 📈 Professional journey
