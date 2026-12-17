@@ -1,4 +1,4 @@
-<h2 align="center">👋 Senior Software Engineer | Applied AI & Cloud Architecture</h2>
+<h2 align="center">👋 Senior Software Engineer | AI Engineering & Multi-Agent Systems | Cloud Architecture</h2>
 <p align="center"><strong>6 years of experience · Enterprise software · AI-driven systems</strong></p>
 <p align="center">Building scalable software, multi-agent systems and intelligent automation for enterprise applications.</p>
 
@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="50%"><strong>☁️ Software & cloud architecture</strong><br>Full-stack applications, scalable cloud services, API integration and reliable delivery.</td>
-    <td width="50%"><strong>🤖 Applied AI & automation</strong><br>Multi-agent systems, model-independent orchestration, tool integration and intelligent workflows.</td>
+    <td width="50%"><strong>🤖 AI engineering & automation</strong><br>Multi-agent systems, model-independent orchestration, tool integration and intelligent workflows.</td>
   </tr>
 </table>
 
